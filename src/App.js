@@ -1,4 +1,4 @@
-import {Route, Switch, HashRouter} from 'react-router-dom'
+import {Route, Routes, HashRouter} from 'react-router-dom'
 import Home from './pages/home/home'
 import About from './pages/about/about'
 import NotFoundPage from './pages/notFound/notFound'
@@ -13,14 +13,14 @@ function App() {
 
   return (
     <HashRouter>
-      <Switch>
+      <Routes>
         {
-          route.map(val => {
-            return <Route path={val.link} exact component={val.page} />
+          route.map((val, index) => {
+            return <Route key={index} path={val.link} element={<val.page />} />
           })
         }
-        <Route component={NotFoundPage} />
-      </Switch>
+        <Route path="*" element={<NotFoundPage />} />
+      </Routes>
     </HashRouter>
   );
 }

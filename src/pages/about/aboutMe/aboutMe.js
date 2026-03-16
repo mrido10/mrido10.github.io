@@ -1,5 +1,5 @@
 import React, { Component } from 'react'
-import { Link } from 'react-router-dom/cjs/react-router-dom.min'
+import { Link } from 'react-router-dom'
 import ProfileImg from '../../../assets/images/profile.jpeg'
 import JsonData from '../../../assets/json/aboutMe.json'
 import HTMLParser from 'html-react-parser'

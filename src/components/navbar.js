@@ -93,8 +93,8 @@ class Navbar extends Component {
                 </div>
                 <div id='itemBoxNavbar' className='itemBoxNavbar' onClick={this.handleKeepNavbar}>
                     {
-                        this.state.navbar.map((val) => {
-                            return navbarItem(val)
+                        this.state.navbar.map((val, index) => {
+                            return <React.Fragment key={index}>{navbarItem(val)}</React.Fragment>
                         })
                     }
                 </div>
