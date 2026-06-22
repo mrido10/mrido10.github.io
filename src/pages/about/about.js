@@ -32,10 +32,10 @@ class About extends Component {
             <div id='container' className='about'>
                 <Navbar />
                 <AboutMe />
-                <Education />
                 <Experience />
                 <Skills />
                 <Portofolio />
+                <Education />                
                 <Contact />
                 <Wave />
             </div>
