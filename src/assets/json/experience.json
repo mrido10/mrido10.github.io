@@ -1,18 +1,36 @@
 {
     "experience": [
         {
-            "year": "January, 2022 - Now",
-            "work": "Backend developer - PT. Paramadaksa Teknologi Nusantara",
+            "year": "June, 2025 - Present",
+            "work": "Software Engineer - Akar Inti Enterprise",
             "detail": [
-                "Development and migrate the existing backend service for B2B distribution management system for Principles with the same business logic"
+                "Streamlined the debugging process by implementing a custom logging mechanism that captures runtime metadata.",
+                "Engineered a custom API Simulator to mimic third-party API, enabling seamless integration testing and decoupling development from external vendor dependencies.",
+                "Implemented a Monitoring & Observability suite using GLP Stack to provide real-time visibility into application health and log aggregation.",
+                "Refactored PPOB reporting services, successfully optimizing legacy data processing logic to improve report generation speed from minutes to seconds.",
+                "Designed and developed a settlement service for parking systems to handle tens of thousands of daily transactions.",
+                "Designed and implemented Disbursement system integrated with Payment Gateways, ensuring secure and automated financial settlement flows with robust error handling"
+            ],
+            "line": "ln"
+        },
+        {
+            "year": "January, 2022 - May, 2025",
+            "work": "Backend Developer - Nexsoft",
+            "detail": [
+                "Led the sub-team in system rewrite of a legacy B2B distribution backend from a monolith architecture to a high-performance service.",
+                "Modernized data infrastructure by implementing Redis for distributed caching and Elasticsearch to enhance complex reporting and search capabilities.",
+                "Orchestrated seamless database migrations utilizing Kafka as a message broker and Change Data Capture (CDC/Debezium)."
             ],
             "line": "ln"
         },
         {
             "year": "June, 2020 - January, 2022",
-            "work": "Fullstack Programmer - PT. Paramadaksa Teknologi Nusantara",
+            "work": "Fullstack Developer - Nexsoft",
             "detail": [
-                "Development web application for B2B distribution management system for Principles"
+                "Maintained and enhanced a large-scale distribution management system monolith application built on Java.",
+                "Developed front-end using JavaScript integrated within JSP templates, ensuring cross-browser compatibility and stability.",
+                "Managed end-to-end feature delivery, ensuring all technical requirements and documentation were met at each project phase.",
+                "Focused on performance tuning and bug fixing for legacy codebases to extend the lifecycle of mission-critical business systems."
             ]
         }
     ]
