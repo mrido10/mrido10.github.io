@@ -1,6 +1,6 @@
 import React, { Component } from 'react'
 import Navbar from '../../components/navbar'
-import {Link} from 'react-router-dom'
+import { Link } from 'react-router-dom'
 import Wave from '../../components/wave'
 import picture from '../../assets/images/homePict.png'
 import AOS from 'aos'
@@ -9,14 +9,14 @@ import './home.css'
 import './container.css'
 import 'aos/dist/aos.css';
 
-class Home extends Component { 
+class Home extends Component {
     componentDidMount() {
         AOS.init({
-            duration : 1500
+            duration: 1500
         })
     }
-    render() {  
-        return(
+    render() {
+        return (
             <div id='container' className='home'>
                 <Navbar />
                 <section id='homeCont'>

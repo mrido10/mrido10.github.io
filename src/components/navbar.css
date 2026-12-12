@@ -16,7 +16,7 @@
     padding: 0;
     box-sizing: border-box;
     display: flex;
-    flex-direction: row; 
+    flex-direction: row;
     flex-wrap: nowrap;
     justify-content: flex-end;
     background-color: #1a1d22;
@@ -38,7 +38,7 @@
     align-items: center;
     height: 100%;
     display: flex;
-    flex-direction: row; 
+    flex-direction: row;
     justify-content: flex-end;
 }
 
@@ -84,9 +84,11 @@
     transition: 0.5s;
     outline: none !important;
 }
+
 #navbarBox .togle:focus {
     outline: none !important;
 }
+
 #navbarBox .togle svg {
     fill: #fff;
     position: relative;
@@ -99,8 +101,13 @@
 
 /* make responsive navbar */
 @media screen and (max-width: 1300px) {
-    #navbarBG, #navbarBox {width: calc(100% - 200px);}
+
+    #navbarBG,
+    #navbarBox {
+        width: calc(100% - 200px);
+    }
 }
+
 @media screen and (max-width: 1000px) {
     #navbarBox {
         width: 0;
@@ -112,8 +119,9 @@
         background-color: transparent;
         transition: all 0.35s ease-in-out;
     }
+
     #itemBoxNavbar {
-        flex-direction: column; 
+        flex-direction: column;
         width: 0;
         height: 100vh;
         justify-content: center;
@@ -121,17 +129,20 @@
         transition: all 0.35s ease-in-out;
         overflow: hidden;
     }
+
     #itemBoxNavbar.active {
         width: 100%;
     }
+
     #itemBoxNavbar .item {
         width: 150px;
         margin: 15px 0;
     }
+
     #navbarBox .togle {
         /* display: block; */
         display: flex;
-    justify-content: center;
-    align-items: center;
+        justify-content: center;
+        align-items: center;
     }
 }

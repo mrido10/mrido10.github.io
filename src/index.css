@@ -1,45 +1,45 @@
 @font-face {
   font-family: 'Montserrat';
   src: url(./assets/font/Montserrat-Regular.ttf),
-      url(./assets/font/Montserrat-SemiBold.ttf),
-      url(./assets/font/Montserrat-SemiBoldItalic.ttf),
-      url(./assets/font/Montserrat-Thin.ttf),
-      url(./assets/font/Montserrat-ThinItalic.ttf), 
-      url(./assets/font/Montserrat-Black.ttf),
-      url(./assets/font/Montserrat-BlackItalic.ttf),
-      url(./assets/font/Montserrat-Bold.ttf),
-      url(./assets/font/Montserrat-BoldItalic.ttf),
-      url(./assets/font/Montserrat-ExtraBold.ttf),
-      url(./assets/font/Montserrat-ExtraBoldItalic.ttf),
-      url(./assets/font/Montserrat-ExtraLight.ttf),
-      url(./assets/font/Montserrat-ExtraLightItalic.ttf),
-      url(./assets/font/Montserrat-Light.ttf),
-      url(./assets/font/Montserrat-Italic.ttf),
-      url(./assets/font/Montserrat-LightItalic.ttf),
-      url(./assets/font/Montserrat-Medium.ttf),
-      url(./assets/font/Montserrat-MediumItalic.ttf),  
+    url(./assets/font/Montserrat-SemiBold.ttf),
+    url(./assets/font/Montserrat-SemiBoldItalic.ttf),
+    url(./assets/font/Montserrat-Thin.ttf),
+    url(./assets/font/Montserrat-ThinItalic.ttf),
+    url(./assets/font/Montserrat-Black.ttf),
+    url(./assets/font/Montserrat-BlackItalic.ttf),
+    url(./assets/font/Montserrat-Bold.ttf),
+    url(./assets/font/Montserrat-BoldItalic.ttf),
+    url(./assets/font/Montserrat-ExtraBold.ttf),
+    url(./assets/font/Montserrat-ExtraBoldItalic.ttf),
+    url(./assets/font/Montserrat-ExtraLight.ttf),
+    url(./assets/font/Montserrat-ExtraLightItalic.ttf),
+    url(./assets/font/Montserrat-Light.ttf),
+    url(./assets/font/Montserrat-Italic.ttf),
+    url(./assets/font/Montserrat-LightItalic.ttf),
+    url(./assets/font/Montserrat-Medium.ttf),
+    url(./assets/font/Montserrat-MediumItalic.ttf),
 }
 
 @font-face {
   font-family: 'Poppins';
   src: url(./assets/font/Poppins-Regular.ttf),
-      url(./assets/font/Poppins-Bold.ttf),
-      url(./assets/font/Poppins-BoldItalic.ttf),
-      url(./assets/font/Poppins-Black.ttf),
-      url(./assets/font/Poppins-BlackItalic.ttf),
-      url(./assets/font/Poppins-ExtraBold.ttf),
-      url(./assets/font/Poppins-ExtraBoldItalic.ttf),
-      url(./assets/font/Poppins-ExtraLight.ttf),
-      url(./assets/font/Poppins-ExtraLightItalic.ttf),
-      url(./assets/font/Poppins-Italic.ttf),
-      url(./assets/font/Poppins-Light.ttf),
-      url(./assets/font/Poppins-LightItalic.ttf),
-      url(./assets/font/Poppins-Medium.ttf),
-      url(./assets/font/Poppins-MediumItalic.ttf),
-      url(./assets/font/Poppins-SemiBold.ttf),
-      url(./assets/font/Poppins-SemiBoldItalic.ttf),
-      url(./assets/font/Poppins-Thin.ttf),
-      url(./assets/font/Poppins-ThinItalic.ttf);
+    url(./assets/font/Poppins-Bold.ttf),
+    url(./assets/font/Poppins-BoldItalic.ttf),
+    url(./assets/font/Poppins-Black.ttf),
+    url(./assets/font/Poppins-BlackItalic.ttf),
+    url(./assets/font/Poppins-ExtraBold.ttf),
+    url(./assets/font/Poppins-ExtraBoldItalic.ttf),
+    url(./assets/font/Poppins-ExtraLight.ttf),
+    url(./assets/font/Poppins-ExtraLightItalic.ttf),
+    url(./assets/font/Poppins-Italic.ttf),
+    url(./assets/font/Poppins-Light.ttf),
+    url(./assets/font/Poppins-LightItalic.ttf),
+    url(./assets/font/Poppins-Medium.ttf),
+    url(./assets/font/Poppins-MediumItalic.ttf),
+    url(./assets/font/Poppins-SemiBold.ttf),
+    url(./assets/font/Poppins-SemiBoldItalic.ttf),
+    url(./assets/font/Poppins-Thin.ttf),
+    url(./assets/font/Poppins-ThinItalic.ttf);
 }
 
 body {
@@ -51,7 +51,7 @@ body {
   -moz-osx-font-smoothing: grayscale;
   color: #fff;
   /* background-color: #1a1d22; */
-  
+
 }
 
 a {
@@ -59,12 +59,21 @@ a {
 }
 
 /* style scrollbar in chrome */
-::-webkit-scrollbar {width: 10px;}
-::-webkit-scrollbar-track {background: #1a1d22;}
-::-webkit-scrollbar-thumb {background-color: #2196F3; border-radius: 5px;}
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1d22;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #2196F3;
+  border-radius: 5px;
+}
 
 /* style scrollbar in firefox */
 :root {
-  scrollbar-width: thin;         
-  scrollbar-color: #2196F3 #1a1d22;  
+  scrollbar-width: thin;
+  scrollbar-color: #2196F3 #1a1d22;
 }

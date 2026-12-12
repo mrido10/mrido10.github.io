@@ -16,7 +16,7 @@
     z-index: 1;
 }
 
-#homeCont .imgCont img{
+#homeCont .imgCont img {
     height: 90vh;
     z-index: 1;
 }
@@ -32,10 +32,12 @@
     font-size: 38px;
     margin: 20px 0 0 0;
 }
+
 #homeCont h2 {
     font-size: 30px;
     margin: 0;
 }
+
 #homeCont h3 {
     font-size: 24px;
     margin: 0;
@@ -60,14 +62,14 @@
     margin-top: 50px;
     font-size: 16px;
 }
-  
+
 #homeCont .button span {
     cursor: pointer;
     display: inline-block;
     position: relative;
     transition: 0.5s;
 }
-  
+
 #homeCont .button span:after {
     content: '>>';
     position: absolute;
@@ -76,11 +78,11 @@
     right: -20px;
     transition: 0.5s;
 }
-  
+
 #homeCont .button:hover span {
     padding-right: 25px;
 }
-  
+
 #homeCont .button:hover span:after {
     opacity: 1;
     right: 0;
@@ -99,6 +101,7 @@
         position: absolute;
         left: 50vw;
     }
+
     #homeCont .imgCont {
         padding: 0;
         position: absolute;
@@ -110,6 +113,7 @@
     #homeCont .imgCont {
         left: -100px;
     }
+
     #homeCont .homeContCtn {
         left: 45vw;
     }
@@ -126,6 +130,7 @@
     #homeCont .imgCont {
         display: none;
     }
+
     #homeCont .homeContCtn {
         left: 0;
         margin: 0 10vw;
@@ -136,12 +141,15 @@
     #homeCont h1 {
         font-size: 32px;
     }
+
     #homeCont h2 {
         font-size: 26px;
     }
+
     #homeCont h3 {
         font-size: 22px;
     }
+
     #homeCont .button {
         width: 160px;
         font-size: 14px;
